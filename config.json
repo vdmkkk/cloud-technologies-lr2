@@ -1,0 +1,21 @@
+{
+  "nodes": 1200,
+  "keys": 4096,
+  "lookups": 16900,
+  "duration_s": 900,
+  "outage_fraction": 0.08,
+  "churn_mean_up_s": 420,
+  "churn_shock_s": 600,
+  "mass_start_s": 450,
+  "mass_min_down_s": 30,
+  "mass_max_down_s": 60,
+  "sample_s": 10,
+  "recovery_windows": 3,
+  "recovery_tolerance_pp": 2,
+  "maintenance_period_s": 8,
+  "probe_slot_s": 0.04,
+  "timeout_s": 50,
+  "tapestry_retry_s": 0.04,
+  "tapestry_hop_limit": 16,
+  "tapestry_candidate_limit": 16
+}

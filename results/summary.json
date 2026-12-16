@@ -1,0 +1,210 @@
+[
+  {
+    "scenario": "stable",
+    "algorithm": "tapestry",
+    "count": 16900,
+    "successes": 16900,
+    "success_pct": 100.0,
+    "recovery_s": null,
+    "baseline_pct": null,
+    "threshold_pct": null,
+    "reasons": {},
+    "hops": {
+      "mean": 2.63532544,
+      "sd": 0.61045542,
+      "median": 3.0,
+      "p95": 3.0
+    },
+    "latency_ms": {
+      "mean": 22.79094893,
+      "sd": 5.43160797,
+      "median": 23.5606905,
+      "p95": 30.39561205
+    },
+    "messages": {
+      "mean": 3.63455621,
+      "sd": 0.61439327,
+      "median": 4.0,
+      "p95": 4.0
+    },
+    "routing_entries": 34.00333333333333,
+    "mean_active_nodes": 1200.0,
+    "maintenance_total": 0,
+    "maintenance_per_node_s": 0.0
+  },
+  {
+    "scenario": "stable",
+    "algorithm": "ping-pong",
+    "count": 16900,
+    "successes": 16900,
+    "success_pct": 100.0,
+    "recovery_s": null,
+    "baseline_pct": null,
+    "threshold_pct": null,
+    "reasons": {},
+    "hops": {
+      "mean": 0.99923077,
+      "sd": 0.02772516,
+      "median": 1.0,
+      "p95": 1.0
+    },
+    "latency_ms": {
+      "mean": 24267.24124916,
+      "sd": 13810.08978505,
+      "median": 24258.551128,
+      "p95": 45575.8694491
+    },
+    "messages": {
+      "mean": 1214.5660355,
+      "sd": 690.50589686,
+      "median": 1214.0,
+      "p95": 2280.0
+    },
+    "routing_entries": 0.0,
+    "mean_active_nodes": 1200.0,
+    "maintenance_total": 0,
+    "maintenance_per_node_s": 0.0
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "tapestry",
+    "count": 16900,
+    "successes": 14807,
+    "success_pct": 87.61538461538461,
+    "recovery_s": 50,
+    "baseline_pct": 88.28748890860693,
+    "threshold_pct": 86.28748890860693,
+    "reasons": {
+      "no_route": 2093
+    },
+    "hops": {
+      "mean": 2.74235159,
+      "sd": 0.75007638,
+      "median": 3.0,
+      "p95": 4.0
+    },
+    "latency_ms": {
+      "mean": 29.36378486,
+      "sd": 20.48861779,
+      "median": 24.699165,
+      "p95": 71.9156363
+    },
+    "messages": {
+      "mean": 3.8752617,
+      "sd": 1.04880912,
+      "median": 4.0,
+      "p95": 6.0
+    },
+    "routing_entries": 33.73478765843559,
+    "mean_active_nodes": 1100.750300115787,
+    "maintenance_total": 238335,
+    "maintenance_per_node_s": 0.24057832792669767
+  },
+  {
+    "scenario": "churn",
+    "algorithm": "ping-pong",
+    "count": 16900,
+    "successes": 14676,
+    "success_pct": 86.84023668639053,
+    "recovery_s": 20,
+    "baseline_pct": 86.42413487133985,
+    "threshold_pct": 84.42413487133985,
+    "reasons": {
+      "no_pong": 1226,
+      "source_offline": 998
+    },
+    "hops": {
+      "mean": 0.9991142,
+      "sd": 0.02975022,
+      "median": 1.0,
+      "p95": 1.0
+    },
+    "latency_ms": {
+      "mean": 23760.13531685,
+      "sd": 13773.08305438,
+      "median": 23574.927945,
+      "p95": 45336.575436
+    },
+    "messages": {
+      "mean": 1140.13648133,
+      "sd": 660.17667945,
+      "median": 1132.0,
+      "p95": 2176.0
+    },
+    "routing_entries": 0.0,
+    "mean_active_nodes": 1100.750300115787,
+    "maintenance_total": 0,
+    "maintenance_per_node_s": 0.0
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "tapestry",
+    "count": 16900,
+    "successes": 16814,
+    "success_pct": 99.49112426035504,
+    "recovery_s": 90,
+    "baseline_pct": 100,
+    "threshold_pct": 98,
+    "reasons": {
+      "no_route": 86
+    },
+    "hops": {
+      "mean": 2.6404187,
+      "sd": 0.62100907,
+      "median": 3.0,
+      "p95": 3.0
+    },
+    "latency_ms": {
+      "mean": 23.08036618,
+      "sd": 7.13653658,
+      "median": 23.6139645,
+      "p95": 30.6488153
+    },
+    "messages": {
+      "mean": 3.64553348,
+      "sd": 0.64880418,
+      "median": 4.0,
+      "p95": 4.0
+    },
+    "routing_entries": 33.99114706839634,
+    "mean_active_nodes": 1195.3303020352027,
+    "maintenance_total": 268488,
+    "maintenance_per_node_s": 0.24957118504573342
+  },
+  {
+    "scenario": "mass",
+    "algorithm": "ping-pong",
+    "count": 16900,
+    "successes": 16787,
+    "success_pct": 99.33136094674556,
+    "recovery_s": 30,
+    "baseline_pct": 100,
+    "threshold_pct": 98,
+    "reasons": {
+      "no_pong": 70,
+      "source_offline": 43
+    },
+    "hops": {
+      "mean": 0.99922559,
+      "sd": 0.02781825,
+      "median": 1.0,
+      "p95": 1.0
+    },
+    "latency_ms": {
+      "mean": 24238.825242,
+      "sd": 13810.94695662,
+      "median": 24253.425191,
+      "p95": 45541.3077998
+    },
+    "messages": {
+      "mean": 1210.97116817,
+      "sd": 689.45030226,
+      "median": 1212.0,
+      "p95": 2272.0
+    },
+    "routing_entries": 0.0,
+    "mean_active_nodes": 1195.3303020352027,
+    "maintenance_total": 0,
+    "maintenance_per_node_s": 0.0
+  }
+]
